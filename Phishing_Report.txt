@@ -1,0 +1,60 @@
+** Title **
+Phishing Email Analysis Report
+
+-----
+
+** Objective **
+The objective of this task is to analyze a suspicious email and identify phishing characteristics such as fake links, spoofed sender, and social engineering techniques.
+
+-----
+
+** Sample Email **
+It is inserted in the screenshots section.
+
+-----
+
+** Phishing Indicators **
+
+Suspicious subject:
+The subject line is highly attractive and persuasive, offering a discount (“Exclusive ₹500 Off on India Trade Tour”) to capture the recipient’s attention and encourage them to open the email and interact with potentially malicious links. 
+
+2. Clickable image:
+The email uses a clickable image instead of plain text links, which may hide a malicious URL and is a common phishing technique.
+
+3. Unsubscribe link:
+The unsubscribe link may be malicious and is often used by attackers to track user activity or redirect to harmful websites.
+
+4. Suspicious Sender Email:
+The sender email address appears as alerts@mailer.moneycontrol.com, which may look legitimate at first glance. However, phishing emails often use similar-looking domains to impersonate trusted organizations. The authenticity of the sender should always be verified.
+
+5. Generic Recipient Information:
+The email does not address the recipient personally and uses a generic format, which is commonly seen in phishing emails sent in bulk.
+
+6. Hidden or Mismatched Links:
+The clickable image may redirect to a different or malicious URL than what is shown. Such hidden links are commonly used in phishing attacks to trick users.
+
+7. Use of Social Engineering:
+The email uses attractive offers and persuasive language to manipulate the user into taking immediate action, which is a common social engineering tactic.
+
+8. Lack of Email Authentication Information:
+The authenticity of the email cannot be confirmed through SPF or DKIM validation, which raises suspicion about whether the email is genuinely from the claimed sender.
+
+-----
+
+** Overall Analysis **
+The email contains multiple phishing indicators such as an attractive and persuasive subject line, use of a clickable image, and a suspicious unsubscribe link. These elements are designed to manipulate users into clicking potentially harmful links. Additionally, the possibility of spoofed sender information and lack of proper authentication further increase the risk. Overall, the email appears to be a phishing attempt and should not be trusted.
+
+-----
+
+** Conclusion **
+This analysis shows that the email is likely a phishing attempt. Users should avoid clicking on suspicious links or images and should verify the authenticity of such emails before taking any action.
+
+
+
+
+
+
+
+
+
+
